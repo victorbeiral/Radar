@@ -15,12 +15,12 @@
 #include <LiquidCrystal_I2C.h>
 
 #define WIFI_SSID           "CLARO_2G20472C"
-#define WIFI_PASSWORD       "6720472C"
+#define WIFI_PASSWORD       ""
 
 #define AIO_SERVER          "io.adafruit.com"
 #define AIO_SERVERPORT      1883
 #define AIO_USERNAME        "Beiral"
-#define AIO_KEY             "aio_YTTd19L5cYCgC8niU6gIVF1Qm21L"
+#define AIO_KEY             ""
 
 #define MAC_BROADCAST       {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF}
 
